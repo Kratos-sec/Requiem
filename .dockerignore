@@ -41,9 +41,15 @@ yarn-error.log
 Thumbs.db
 
 # Project specific
-qshield-backend/frontend-static/
-qshield-backend/domains.txt
-qshield-backend/dns_live.txt
-qshield-backend/http_live.txt
-qshield-backend/nmap_targets.txt
-qshield-backend/nuclei_targets.txt
+requiem-backend/frontend-static/
+requiem-backend/domains.txt
+requiem-backend/dns_live.txt
+requiem-backend/http_live.txt
+requiem-backend/nmap_targets.txt
+requiem-backend/nuclei_targets.txt
+
+# Local SQLite state
+**/*.db
+**/*.db-wal
+**/*.db-shm
+**/*.db-journal

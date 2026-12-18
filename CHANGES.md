@@ -1,10 +1,10 @@
-# QShield — Changes & Setup Guide
+# Requiem — Changes & Setup Guide
 
 ## What Was Changed
 
 ### User Authentication System (New Feature)
 
-A full user signup/login system was added to QShield with SQL Injection protection built in.
+A full user signup/login system was added to Requiem with SQL Injection protection built in.
 
 #### New Backend Files
 
@@ -20,7 +20,7 @@ A full user signup/login system was added to QShield with SQL Injection protecti
 
 - **`backend/app/main.py`**
   - Imports reorganized to the top (removed mid-file imports)
-  - Calls `Base.metadata.create_all()` on startup to auto-create the `qshield.db` SQLite database
+  - Calls `Base.metadata.create_all()` on startup to auto-create the `requiem.db` SQLite database
   - Registered the `/auth` router
 
 #### New Frontend Files
@@ -66,7 +66,7 @@ npm install
 
 ### Running the Backend
 
-From the `qshield-backend/` directory:
+From the `requiem-backend/` directory:
 
 ```bash
 python -m uvicorn backend.app.main:app --reload
@@ -77,13 +77,13 @@ The API will be available at `http://localhost:8000`
 - Swagger docs: `http://localhost:8000/docs`
 - Auth endpoints: `http://localhost:8000/auth/register` and `http://localhost:8000/auth/login`
 
-> A `qshield.db` SQLite file will be automatically created in `backend/app/` on first startup.
+> A `requiem.db` SQLite file will be automatically created in `backend/app/` on first startup.
 
 ---
 
 ### Running the Frontend (Dev Mode)
 
-From the `qshield-backend/frontend/` directory:
+From the `requiem-backend/frontend/` directory:
 
 ```bash
 npm run dev

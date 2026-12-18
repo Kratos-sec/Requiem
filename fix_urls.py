@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-src_dir = Path("qshield-backend/frontend/src")
+src_dir = Path("requiem-backend/frontend/src")
 
 count = 0
 for filepath in src_dir.rglob("*.*"):

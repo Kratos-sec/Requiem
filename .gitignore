@@ -10,6 +10,9 @@ __pycache__/
 
 # Database
 *.db
+*.db-wal
+*.db-shm
+*.db-journal
 *.sqlite3
 
 # Executables / Binaries
@@ -32,6 +35,16 @@ node_modules/
 # VS Code
 .vscode/
 # Backend data
-qshield-backend/backend/data/scans.json
-qshield-backend/backend/data/schedules.json
+requiem-backend/backend/data/scans.json
+requiem-backend/backend/data/schedules.json
 
+
+# Generated scan data and build diagnostics
+requiem-backend/backend/data/*.json
+requiem-backend/domains.txt
+requiem-backend/dns_live.txt
+requiem-backend/http_live.txt
+requiem-backend/nmap_targets.txt
+requiem-backend/nuclei_targets.txt
+requiem-backend/frontend/build_err.txt
+requiem-backend/frontend/build_error.txt

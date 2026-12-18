@@ -3,11 +3,11 @@ FROM node:20 AS frontend-builder
 WORKDIR /app/frontend
 
 # Copy package files and install dependencies
-COPY qshield-backend/frontend/package*.json ./
+COPY requiem-backend/frontend/package*.json ./
 RUN npm install
 
 # Copy frontend source and build
-COPY qshield-backend/frontend/ ./
+COPY requiem-backend/frontend/ ./
 RUN npm run build
 
 
@@ -40,11 +40,11 @@ RUN wget https://github.com/projectdiscovery/nuclei/releases/download/v3.9.0/nuc
     rm nuclei_3.9.0_linux_amd64.zip
 
 # Python dependencies
-COPY qshield-backend/requirements.txt ./
+COPY requiem-backend/requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Backend source
-COPY qshield-backend/backend/ ./backend/
+COPY requiem-backend/backend/ ./backend/
 
 # Built frontend
 COPY --from=frontend-builder /app/frontend/dist/ ./frontend/dist/
